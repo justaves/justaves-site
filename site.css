@@ -124,7 +124,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .hhero .who p{font-size:21px;line-height:1.45;margin:12px 0 0;max-width:340px}
 .hhero img{width:100%;max-width:1100px;margin-left:auto}
 .folder{padding:0 var(--g) 0;max-width:1440px;margin:-60px auto 0;position:relative}
-.hhero img{vertical-align:bottom;mix-blend-mode:multiply}
+.hhero img{vertical-align:bottom}
 .folder .body{background:#fff;border:1px solid var(--beige);border-top-right-radius:16px;padding:56px}
 .folder .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .folder h2{font-weight:700;font-size:64px;line-height:1;letter-spacing:-.03em;margin:0 0 12px}
