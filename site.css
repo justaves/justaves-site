@@ -14,7 +14,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .logo{text-decoration:none;white-space:nowrap;line-height:1}
 .logo b{font-family:var(--sans);font-weight:700;letter-spacing:-.03em}
 .logo i{font-family:var(--serif);font-weight:400}
-.logo i span{color:var(--red)}
+.logo i span{color:inherit}
 /* nav */
 .nav{display:flex;justify-content:space-between;align-items:center;padding:28px var(--g);max-width:1440px;margin:0 auto}
 .nav .logo{font-size:24px}
@@ -123,7 +123,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .hhero .who{align-self:center;padding-bottom:80px}
 .hhero .who p{font-size:21px;line-height:1.45;margin:12px 0 0;max-width:340px}
 .hhero img{width:100%;max-width:1100px;margin-left:auto}
-.folder{padding:0 var(--g) 0;max-width:1440px;margin:0 auto}
+.folder{padding:0 var(--g) 0;max-width:1440px;margin:-60px auto 0;position:relative}
+.hhero img{vertical-align:bottom;mix-blend-mode:multiply}
 .folder .body{background:#fff;border:1px solid var(--beige);border-top-right-radius:16px;padding:56px}
 .folder .top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
 .folder h2{font-weight:700;font-size:64px;line-height:1;letter-spacing:-.03em;margin:0 0 12px}
@@ -203,7 +204,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .foot .mail{font-size:24px;text-decoration:none;border-bottom:1px solid currentColor}
 .foot .soc{display:flex;flex-direction:column;gap:14px;align-items:flex-end}
 .foot .bot{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(245,243,240,.3);margin-top:72px;padding-top:24px;gap:16px}
-.foot .logo{font-size:60px}.foot .logo i span{color:var(--red)}
+.foot .logo{font-size:60px}.foot .logo i span{color:inherit}
 .skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;background:#fff;padding:8px 12px;z-index:9}
 /* ---------- mobile ---------- */
 @media (max-width:900px){
@@ -236,7 +237,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
  .trait{grid-template-columns:110px 1fr;gap:12px}
  .voice{grid-template-columns:1fr}
  .eyeslide{grid-template-columns:1fr;padding:28px 20px;gap:28px}.eyeslide h3{font-size:40px}
- .hhero{grid-template-columns:1fr;padding:0 var(--g)}.hhero .who{order:2;padding:20px 0 48px}
+ .hhero{grid-template-columns:1fr;padding:0 var(--g)}.hhero .who{order:0;padding:8px 0 24px}
+ .folder{margin-top:-48px}
+ .hhero img{width:72%;margin-left:auto}
  .hhero .who p{font-size:18px}
  .folder .body{padding:28px 20px;border-top-right-radius:12px}.folder h2{font-size:44px}
  .mb{grid-template-columns:1fr}.mb .pair{grid-template-columns:1fr 1fr;gap:14px}
