@@ -175,7 +175,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .statement p{font-size:21px;line-height:1.45;margin:0}
 .chain{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center;margin:28px 0 56px;font-weight:500}
 .chain span.ar{opacity:.4}
-.princ{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.princ{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
 .princ h3{font-family:var(--serif);font-weight:500;font-size:30px;line-height:1.1;margin:0 0 14px;white-space:pre-line}
 .roles .r{display:grid;grid-template-columns:420px 1fr 160px;gap:40px;border-top:1px solid var(--beige);padding:22px 0;align-items:baseline}
 .roles .r .n{font-family:var(--serif);font-weight:500;font-size:26px}
