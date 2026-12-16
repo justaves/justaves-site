@@ -410,3 +410,87 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
  .agal{grid-template-columns:1fr}
  .c2{padding-top:40px;padding-bottom:56px;gap:40px}.c2 .body{font-size:17px}.c2 .mail{font-size:19px}
 }
+
+/* ===== v3 hierarchy mock ===== */
+.v2 h1,.v2 h2,.v2 h3{font-family:var(--sans);font-weight:700;color:var(--ink);letter-spacing:-.035em;line-height:1.02}
+.meta3{font-size:14px;color:var(--mute);font-weight:500}
+/* hero */
+.hero3{display:grid;grid-template-columns:1.1fr .9fr;align-items:end;gap:48px;padding-top:72px;padding-bottom:88px}
+.hero3 h1{font-size:clamp(56px,6.4vw,96px);letter-spacing:-.045em;max-width:11ch}
+.hero3 .title{font-size:17px;font-weight:500;color:var(--ink);margin-top:28px!important}
+.hero3 .bio{font-size:19px;line-height:1.5;color:var(--mute);max-width:44ch;margin-top:12px!important}
+.hero3 .actions{margin-top:32px}
+.hero3 .portrait img{aspect-ratio:4/3;object-fit:cover;object-position:50% 46%}
+/* folder */
+.folderTab h2{font-size:18px;letter-spacing:-.01em}
+.fsheet{padding:32px}
+.pcard .cardText{padding-top:18px}
+.pcard h3{font-size:28px;margin-top:6px}
+.pcard strong{font-size:15px;margin-top:10px}
+.support{margin-top:48px}
+.personal{margin-top:48px;padding-top:28px}
+.personal h3{font-size:22px}
+.aboutx{padding-top:120px;padding-bottom:120px}
+.aboutx h2{font-size:56px;letter-spacing:-.045em}
+.aboutx p{font-size:19px;line-height:1.55}
+.foot2{padding-block:80px}
+.foot2 h2{font-size:56px;letter-spacing:-.045em}
+/* case */
+.case2 h1{font-size:clamp(52px,6.6vw,104px);letter-spacing:-.045em;margin:14px 0 24px}
+.case2 .meta3{margin-top:32px}
+.deck{font-size:22px;line-height:1.45;max-width:30em}
+.proof{margin-top:40px;padding:24px 0;align-items:end}
+.proof strong{font:700 56px/1 var(--sans);letter-spacing:-.04em;color:var(--plum)}
+.proof .k{font-size:14px;color:var(--mute);font-weight:500;display:block;margin-bottom:6px}
+.proof p{font-size:17px}
+.caseArt{margin-top:40px}
+.story{padding-block:120px}
+.caseArt + .story{padding-top:96px}
+.story h2{font-size:40px}
+.story p{font-size:18px;line-height:1.6}
+.story ol{counter-reset:s;list-style:none;margin-top:24px}
+.story li{counter-increment:s;padding:16px 8px 0 0;font-weight:500}
+.story li::before{content:counter(s);display:block;font-weight:700;font-size:28px;letter-spacing:-.03em;color:var(--plum);margin-bottom:6px}
+.watch2 .in{padding-block:72px}
+.watch2 h2{font-size:40px}
+.watch2 .meta3{color:rgba(245,243,240,.75)}
+.v2 .h2{font-size:40px}
+@media (max-width:760px){
+ .hero3{grid-template-columns:1fr;gap:28px;padding-top:36px;padding-bottom:48px}
+ .hero3 h1{font-size:52px}.hero3 .bio{font-size:17px}
+ .fsheet{padding:14px}.support{margin-top:32px}
+ .pcard h3{font-size:24px}
+ .aboutx{padding-block:64px}.aboutx h2,.foot2 h2{font-size:40px}.aboutx p{font-size:17px}
+ .foot2{padding-block:56px}
+ .case2 h1{font-size:48px}.deck{font-size:18px}
+ .proof strong{font-size:44px}
+ .story{padding-block:64px}.caseArt + .story{padding-top:56px}
+ .story h2,.watch2 h2,.v2 .h2{font-size:32px}
+ .watch2 .in{padding-block:48px}
+}
+
+/* ===== v3 site-wide ===== */
+:root{--serif:var(--sans)}
+.logo i,.mh .logo i{font-family:"Playfair Display",Georgia,serif!important;font-style:italic;font-weight:400}
+h1,h2,h3{font-weight:700;letter-spacing:-.035em}
+.kicker{font-style:normal;font-weight:700;letter-spacing:-.03em}
+.label{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+.chead h1,.wrow h2,.next h2,.ahero h1{font-weight:700!important;letter-spacing:-.045em}
+.roles .r .n,.alist .r .n,.princ h3{font-weight:700;letter-spacing:-.02em}
+.v2 h1,.v2 h2,.v2 h3{font-family:var(--sans)}
+.wrow .link{white-space:nowrap;flex:none}
+.wproof{font-size:18px;font-weight:700;margin:0 0 4px!important;color:var(--paper)}
+.whead{padding-bottom:56px}
+/* head sits on the folder */
+.hero3{padding-bottom:0;align-items:end}
+.hero3>div:first-child{padding-bottom:96px}
+.hero3 .portrait img{aspect-ratio:3/2;object-fit:contain;object-position:50% 100%;display:block}
+.folderTab{height:52px;display:flex;align-items:center}
+#selected-work{margin-top:-52px;position:relative}
+@media (max-width:760px){
+ .hero3>div:first-child{padding-bottom:0}
+ .hero3{gap:32px}
+ .hero3 .portrait img{width:66%;margin-left:auto}
+ .folderTab{height:46px}
+ #selected-work{margin-top:-46px}
+}
