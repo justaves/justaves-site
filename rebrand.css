@@ -92,7 +92,7 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
 .hgrid{display:grid;grid-template-columns:440px 1fr;gap:48px;margin-top:28px;align-items:end}
 .hgrid .label{text-transform:uppercase}
 .hgrid .label{color:var(--muted);margin:0 0 18px}
-.hgrid .line{font-size:24px;line-height:1.35;font-weight:500;letter-spacing:-.01em;margin:0 0 28px;max-width:400px}
+.hgrid .line{font-size:17px;line-height:1.55;font-weight:400;letter-spacing:0;margin:0 0 28px;max-width:400px}
 .hgrid .body{font-size:18px;line-height:1.55;color:var(--muted);margin:0 0 28px}
 .hgrid .actions{display:flex;gap:28px;align-items:center}
 .hgrid .actions .textLink{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
@@ -233,7 +233,7 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
   .hgrid{gap:0;margin-top:20px}
   .hgrid .photo{order:2;aspect-ratio:4/3;margin:32px 0 0}
   .hgrid>div:not(.photo){padding:0 20px}
-  .hgrid .line{font-size:19px;line-height:1.45;max-width:none;margin-bottom:22px}
+  .hgrid .line{font-size:17px;line-height:1.55;max-width:none;margin-bottom:22px}
   .hgrid .label{margin:4px 0 12px;font-size:12px}
   .hgrid>div:not(.photo){border-top:1px solid var(--rule);padding-top:18px;margin:0 20px;padding-left:0;padding-right:0}
   .jhero .thin{display:none}
