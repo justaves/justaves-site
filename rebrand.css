@@ -284,3 +284,20 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
   .mine .links::-webkit-scrollbar{display:none}
   .mine .links a{flex:none;text-decoration:none;border:1px solid var(--fg);border-radius:999px;padding:10px 16px;font-size:12px}
 }
+
+/* episode row (Bet on Black) */
+.story .eps{grid-column:1/-1;margin-top:48px}
+.epshead{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+.eprow{list-style:none;margin:0;padding:0 0 8px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.eprow::-webkit-scrollbar{display:none}
+.ep{position:relative;scroll-snap-align:start;background:var(--block);color:var(--on-block);aspect-ratio:4/5;padding:20px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:0!important;counter-increment:none}
+.ep::before{content:none!important}
+.epn{position:absolute;top:-.08em;right:.06em;font-family:var(--display);font-weight:800;font-size:200px;line-height:1;color:transparent;-webkit-text-stroke:2px var(--on-block);opacity:.35}
+.epk{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-bottom:8px}
+.ept{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:30px;line-height:.92}
+@media (max-width:760px){.eprow{grid-auto-columns:62vw;margin-right:-20px;padding-right:20px}.epn{font-size:170px}}
+.story>*{min-width:0}
+.story .eps{min-width:0;max-width:100%}
+.eprow .ep{padding:22px!important;margin:0!important}
+.eprow .ep .ept,.eprow .ep .epk{position:relative;z-index:1}
+.story ol.eprow{grid-template-columns:none!important;grid-column:auto;margin-top:0}
