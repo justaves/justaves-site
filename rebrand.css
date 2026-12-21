@@ -482,3 +482,21 @@ img + .label + p,.ph + .label + p,figure figcaption + p,.person strong{font-size
 [data-loop] video.loopv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
 [data-loop].is-moving video.loopv{opacity:1}
 .mood figure figcaption{margin-top:8px}
+
+/* ImagineIf: branding carousel + in the media */
+.brandsec .guide .slide{min-height:0;padding:32px 40px}
+.bshot{margin:0;aspect-ratio:16/9;overflow:hidden;background:#000}
+.bshot img{width:100%;height:100%;object-fit:cover;display:block}
+.bcap{font-size:15px;line-height:1.5;color:#6B5A4E;max-width:720px;margin:16px 0 0}
+.mood .row.n3{gap:16px}
+.media2{padding:72px 0}
+.media2 .shell{max-width:1440px;margin:0 auto;padding:0 48px}
+.mcards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.mcard{display:flex;flex-direction:column;gap:12px;padding:32px;background:var(--block);color:var(--on-block);text-decoration:none;min-height:300px;transition:transform .3s}
+.mcard:hover{transform:translateY(-3px)}
+.mcard .mo{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.mcard .mt{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(30px,3vw,44px);line-height:.95}
+.mcard .md{font-size:15px;line-height:1.55;opacity:.85;max-width:520px}
+.mcard .mg{margin-top:auto;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:760px){.brandsec .guide .slide{padding:20px}.mcards{grid-template-columns:1fr}.media2 .shell{padding:0 20px}.media2{padding:48px 0}.mood .row.n3{flex-direction:column}.mcard{min-height:0;padding:24px}}
+.media2 .h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(36px,4vw,56px);line-height:.92;margin:8px 0 0}
