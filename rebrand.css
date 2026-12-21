@@ -231,9 +231,12 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
   .jhero h1{white-space:normal;font-size:38.5vw;line-height:.8;margin:10px 18px 12px;letter-spacing:-.02em}
   .jhero h1 span{display:block}
   .hgrid{gap:0;margin-top:20px}
-  .hgrid .photo{order:-1;aspect-ratio:4/3;margin:0 0 28px}
+  .hgrid .photo{order:2;aspect-ratio:4/3;margin:32px 0 0}
   .hgrid>div:not(.photo){padding:0 20px}
-  .hgrid .line{font-size:21px;max-width:none}
+  .hgrid .line{font-size:19px;line-height:1.45;max-width:none;margin-bottom:22px}
+  .hgrid .label{margin:4px 0 12px;font-size:12px}
+  .hgrid>div:not(.photo){border-top:1px solid var(--rule);padding-top:18px;margin:0 20px;padding-left:0;padding-right:0}
+  .jhero .thin{display:none}
   /* billboard carousel: full bleed, poster-tall, centered like the app */
   .featured{padding:40px 0 16px}
   .featured .secthead{padding:0 20px}
