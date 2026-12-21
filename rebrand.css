@@ -500,3 +500,7 @@ img + .label + p,.ph + .label + p,figure figcaption + p,.person strong{font-size
 .mcard .mg{margin-top:auto;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:760px){.brandsec .guide .slide{padding:20px}.mcards{grid-template-columns:1fr}.media2 .shell{padding:0 20px}.media2{padding:48px 0}.mood .row.n3{flex-direction:column}.mcard{min-height:0;padding:24px}}
 .media2 .h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(36px,4vw,56px);line-height:.92;margin:8px 0 0}
+.caseTop .proof{grid-template-columns:repeat(3,1fr);gap:22px 32px;align-items:start}
+.caseTop .proof .k{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.caseTop .proof p{font-size:16px;margin:0}
+@media (max-width:760px){.caseTop .proof{grid-template-columns:1fr 1fr;gap:18px}}
