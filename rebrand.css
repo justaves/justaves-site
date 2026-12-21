@@ -220,3 +220,55 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
 .watch2 h2{color:var(--on-block)!important;font-family:var(--display)!important;font-weight:800!important;text-transform:uppercase;line-height:.92!important;font-size:clamp(36px,4vw,56px)!important}
 .watch2 p{color:var(--on-block)}
 .caseTop>.textLink,.chead>.link{display:inline-block;margin:24px 0 12px}
+
+/* ===== mobile: editorial masthead + Netflix app feel ===== */
+@media (max-width:760px){
+  .nav2{background:color-mix(in srgb,var(--bg) 85%,transparent)}
+  /* home masthead: stacked name, edge to edge */
+  .jhero{padding:14px 0 32px}
+  .jhero .rule,.jhero .thin{margin:0 20px}
+  .jhero .rule{height:5px}
+  .jhero h1{white-space:normal;font-size:38.5vw;line-height:.8;margin:10px 18px 12px;letter-spacing:-.02em}
+  .jhero h1 span{display:block}
+  .hgrid{gap:0;margin-top:20px}
+  .hgrid .photo{order:-1;aspect-ratio:4/3;margin:0 0 28px}
+  .hgrid>div:not(.photo){padding:0 20px}
+  .hgrid .line{font-size:21px;max-width:none}
+  /* billboard carousel: full bleed, poster-tall, centered like the app */
+  .featured{padding:40px 0 16px}
+  .featured .secthead{padding:0 20px}
+  .secthead h2,.shelf h2{font-size:30px!important}
+  .bill{height:auto;aspect-ratio:4/5.4}
+  .bill::before{background:linear-gradient(to bottom,rgba(42,26,18,0) 30%,rgba(42,26,18,.55) 55%,rgba(42,26,18,.96) 100%)}
+  .bill .c{left:20px;right:20px;bottom:84px;text-align:center;max-width:none}
+  .bill h3{font-size:16vw;line-height:.84}
+  .bill .m2{margin-bottom:16px}
+  .bill .cta{padding:13px 22px}
+  .featured .cctl{left:0;right:0;bottom:22px;justify-content:center}
+  .cctl button{width:40px;height:40px;font-size:16px}
+  /* work: app-style hero + compact poster rows */
+  .whero{height:86vh;min-height:560px}
+  .whero::before{background:linear-gradient(to bottom,rgba(42,26,18,.25) 0%,rgba(42,26,18,0) 30%,rgba(42,26,18,.6) 62%,rgba(42,26,18,.95) 88%)}
+  .whero::after{height:10%}
+  .whero .c{left:20px;right:20px;bottom:11%;text-align:center}
+  .whero h2.disp{font-size:16vw!important;line-height:.84!important}
+  .whero .m2{font-size:14px}
+  .shelf{padding:12px 0 20px 16px}
+  .shelf .row{gap:8px;padding:8px 16px 12px 0}
+  .poster{flex-basis:31vw;max-width:150px}
+  .poster .c{left:10px;right:10px;bottom:10px}
+  .poster .pk,.poster .pp,.poster .pg{display:none}
+  .poster b{font-size:19px;line-height:.92}
+  .poster::after{background:linear-gradient(to bottom,rgba(42,26,18,0) 50%,rgba(42,26,18,.9))}
+  /* case study title screens */
+  .thero{height:82vh;min-height:520px}
+  .thero::before{background:linear-gradient(to bottom,rgba(42,26,18,.2),rgba(42,26,18,0) 30%,rgba(42,26,18,.65) 70%)}
+  .thero::after{height:16%}
+  .thero-in{bottom:15%;text-align:center}
+  .thero .eyebrow{font-size:11px;letter-spacing:.14em}
+  .thero h1{font-size:17vw;line-height:.84}
+  .caseTop,.chead{text-align:left}
+  .story h2,.blk h2.h2,.blk>h2,.abody h2,.alist h2{font-size:12vw!important}
+  .next h2,.wrow h2{font-size:13vw!important}
+  .foot3 h2{font-size:15vw}
+}
