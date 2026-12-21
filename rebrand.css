@@ -301,3 +301,19 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
 .eprow .ep{padding:22px!important;margin:0!important}
 .eprow .ep .ept,.eprow .ep .epk{position:relative;z-index:1}
 .story ol.eprow{grid-template-columns:none!important;grid-column:auto;margin-top:0}
+
+/* About > How I work: clear hierarchy */
+.sublab{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:8px 0 14px}
+.steps{list-style:none;margin:0 0 48px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.steps li{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);padding:10px 14px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.steps li span{color:var(--muted);font-weight:500}
+.princ2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.princ2>div{border-top:2px solid var(--fg);padding-top:16px}
+.princ2 h3{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:28px;line-height:.95;margin:0 0 10px}
+.acc .abd .princ2 p{font-size:16px;line-height:1.55;color:var(--muted);margin:0}
+@media (max-width:760px){
+  .princ2{grid-template-columns:1fr;gap:24px}
+  .princ2 h3{font-size:24px}
+  .steps li{padding:8px 12px;font-size:12px}
+}
+.acc .abd p.sublab{font-size:12px;line-height:1.4;margin:8px 0 14px}
