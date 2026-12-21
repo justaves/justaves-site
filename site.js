@@ -95,3 +95,29 @@ document.querySelectorAll('.collab .tpause').forEach(function (b) {
     b.textContent = on ? 'Play' : 'Pause';
   });
 });
+
+// Motion: any element with data-loop="clip.mp4" swaps its image for a muted looping video
+// when it scrolls into view. Skipped for reduced motion and on save-data connections.
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var saveData = navigator.connection && navigator.connection.saveData;
+  if (reduce || saveData || !('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var el = e.target, v = el.querySelector('video.loopv');
+      if (e.isIntersecting) {
+        if (!v) {
+          var img = el.querySelector('img');
+          v = document.createElement('video');
+          v.className = 'loopv'; v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', '');
+          v.preload = 'auto'; if (img) v.poster = img.currentSrc || img.src;
+          v.src = el.getAttribute('data-loop');
+          v.addEventListener('canplay', function () { el.classList.add('is-moving'); }, { once: true });
+          el.appendChild(v);
+        }
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      } else if (v) { v.pause(); }
+    });
+  }, { threshold: 0.25 });
+  document.querySelectorAll('[data-loop]').forEach(function (el) { io.observe(el); });
+})();

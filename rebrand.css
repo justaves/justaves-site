@@ -476,3 +476,9 @@ img + .label + p,.ph + .label + p,figure figcaption + p,.person strong{font-size
 .hgrid .photo{margin-top:-15%}
 .pressbtns{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
 .next .c h2,.next .c .label,.next .c .link{color:#F5F3F0!important}
+
+/* Motion loops (data-loop) */
+[data-loop]{position:relative;overflow:hidden}
+[data-loop] video.loopv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+[data-loop].is-moving video.loopv{opacity:1}
+.mood figure figcaption{margin-top:8px}
