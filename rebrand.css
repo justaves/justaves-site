@@ -472,3 +472,5 @@ a.rcard:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 /* Captions under images on work pages match the About photo captions */
 main figcaption,main figcaption.label,img + .label,.ph + .label,.person .label,.person span{font-size:13px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important;line-height:1.4}
 img + .label + p,.ph + .label + p,figure figcaption + p,.person strong{font-size:13px!important;line-height:1.5!important}
+.hgrid .photo{margin-top:-19%}.hgrid .photo img{width:min(100%,700px)}@media (max-width:760px){.hgrid .photo{margin-top:24px}}
+.hgrid .photo{margin-top:-15%}
