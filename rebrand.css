@@ -442,3 +442,29 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
 .collab.inacc .tpause{margin:0 48px 20px}
 @media (max-width:760px){.collab.inacc{margin:0 -20px}.collab.inacc .tpause{margin:0 20px 16px}}
 .acc .abd p.rbody{font-size:12px;line-height:1.3;margin:0 0 18px}.acc .abd .tl p{max-width:none}
+
+/* ===== Hero: full fro, rising over the name ===== */
+.jhero h1{position:relative;z-index:1}
+.hgrid .photo{aspect-ratio:auto!important;overflow:visible;position:relative;z-index:2;margin-top:-34%;display:flex;justify-content:center;pointer-events:none}
+.hgrid .photo img{width:min(100%,780px);height:auto!important;object-fit:contain}
+@media (max-width:760px){
+  .hgrid .photo{margin-top:24px;aspect-ratio:auto!important}
+  .hgrid .photo img{width:88%}
+}
+
+/* ===== Recognition cards (episode-card style) ===== */
+.rcards{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.rcard{position:relative;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/5;padding:24px;background:var(--block);color:var(--on-block);overflow:hidden;text-decoration:none}
+.rbig{position:absolute;top:18px;right:14px;height:62%;width:auto;color:var(--on-block);opacity:.4;transition:opacity .3s,transform .4s}
+a.rcard:hover .rbig{opacity:.7;transform:translateY(-4px)}
+.rk{position:relative;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin-bottom:10px}
+.rt{position:relative;font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(28px,2.6vw,40px);line-height:.92;margin-bottom:12px}
+.rd{position:relative;font-size:14px;line-height:1.45;opacity:.85}
+.rgo{position:relative;margin-top:16px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px}
+a.rcard:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
+@media (max-width:760px){
+  .rcards{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72vw;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-right:-20px;padding-right:20px}
+  .rcards::-webkit-scrollbar{display:none}
+  .rcards li{scroll-snap-align:start}
+}
+.rbig{height:52%}
