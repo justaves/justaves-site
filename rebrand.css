@@ -92,7 +92,7 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
 .hgrid{display:grid;grid-template-columns:440px 1fr;gap:48px;margin-top:28px;align-items:end}
 .hgrid .label{text-transform:uppercase}
 .hgrid .label{color:var(--muted);margin:0 0 18px}
-.hgrid .line{font-size:32px;line-height:1.25;font-weight:500;letter-spacing:-.01em;margin:0 0 18px}
+.hgrid .line{font-size:24px;line-height:1.35;font-weight:500;letter-spacing:-.01em;margin:0 0 28px;max-width:400px}
 .hgrid .body{font-size:18px;line-height:1.55;color:var(--muted);margin:0 0 28px}
 .hgrid .actions{display:flex;gap:28px;align-items:center}
 .hgrid .actions .textLink{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
