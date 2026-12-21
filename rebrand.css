@@ -468,3 +468,7 @@ a.rcard:focus-visible{outline:2px solid var(--fg);outline-offset:3px}
   .rcards li{scroll-snap-align:start}
 }
 .rbig{height:52%}
+
+/* Captions under images on work pages match the About photo captions */
+main figcaption,main figcaption.label,img + .label,.ph + .label,.person .label,.person span{font-size:13px!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;color:var(--muted)!important;line-height:1.4}
+img + .label + p,.ph + .label + p,figure figcaption + p,.person strong{font-size:13px!important;line-height:1.5!important}
