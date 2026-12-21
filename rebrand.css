@@ -275,3 +275,12 @@ body{background:var(--bg);color:var(--fg);transition:background .3s,color .3s}
   .next h2,.wrow h2{font-size:13vw!important}
   .foot3 h2{font-size:15vw}
 }
+.mine-k{display:none}
+@media (max-width:760px){
+  .mine{padding:24px 20px 56px;gap:12px}
+  .mine h3,.mine p{display:none}
+  .mine-k{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .mine .links{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;margin:0 -20px;padding:0 20px}
+  .mine .links::-webkit-scrollbar{display:none}
+  .mine .links a{flex:none;text-decoration:none;border:1px solid var(--fg);border-radius:999px;padding:10px 16px;font-size:12px}
+}
