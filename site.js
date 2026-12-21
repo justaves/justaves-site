@@ -86,3 +86,12 @@
     });
   }
 })();
+
+// collaborations ticker pause
+document.querySelectorAll('.collab .tpause').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var c = b.closest('.collab'), on = c.classList.toggle('paused');
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.textContent = on ? 'Play' : 'Pause';
+  });
+});
