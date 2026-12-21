@@ -40,7 +40,17 @@
     var x0 = null;
     c.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
     c.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) { show(i + (dx < 0 ? 1 : -1)); restart(); } x0 = null; });
-    show(0); restart();
+    show(0);
+    // start the carousel (and its timer) on slide 1 when it scrolls into view
+    if ('IntersectionObserver' in window) {
+      var seen = false;
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { if (!seen) { seen = true; show(0); } restart(); }
+          else clearInterval(timer);
+        });
+      }, { threshold: 0.4 }).observe(c);
+    } else restart();
   });
 
   // Poster hover previews: data-video (mp4 loop) or data-yt (YouTube, muted loop).
